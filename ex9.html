@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 9</title>
+</head>
+<body>
+    <h1>Exercício 9</h1>
+    <p id="mensagem"></p>
+
+    <script>
+    let nomes = [];
+    for (let i = 1; i <= 5; i++) {
+      let nome = prompt(`Digite o nome ${i}:`);
+      nomes.push(nome);
+    }
+    let lista = document.getElementById("mensagem");
+    nomes.forEach(nome => {
+      let li = document.createElement("li");
+      li.textContent = nome;
+      mensagem.appendChild(li);
+    });
+</script>
+</body>
+</html>
